@@ -20,6 +20,7 @@ Course materials such as lectures, slides, illustrations, and past papers are of
 - Allow the instructor or course representative to upload the official version of each file.
 - Give students view/download access so everyone works from the same updated copy.
 - Add a simple file-naming and update note so students can quickly find the latest version.
+- Example file name: `CourseName_Week3_Lecture.pdf`, so the course, week, and content type are clear at a glance.
 
 ## Who Would Use It?
 
