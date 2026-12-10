@@ -7,11 +7,20 @@
 
 ## Evidence Checklist
 
-- [ ] Repository created
-- [ ] At least 3 Issues created
-- [ ] One branch and one meaningful commit for seat 29693
-- [ ] One branch and one meaningful commit for seat 29692
-- [ ] One Pull Request opened by seat 29693
-- [ ] One Pull Request opened by seat 29692
-- [ ] At least one teammate PR reviewed with a helpful comment
-- [ ] Approved PRs merged into `main`
+- [x] Repository created
+- [x] At least 3 Issues created
+- [x] One branch and one meaningful commit for seat 29693
+- [x] One branch and one meaningful commit for seat 29692
+- [x] One Pull Request opened by seat 29693
+- [x] One Pull Request opened by seat 29692
+- [x] At least one teammate PR reviewed with a helpful comment
+- [x] Approved PRs merged into `main`
+
+## Evidence Links
+
+- Repository: https://github.com/MostafaElramal/cloud-campus-ideas-29692-29693
+- Issue #1: https://github.com/MostafaElramal/cloud-campus-ideas-29692-29693/issues/1
+- Issue #2: https://github.com/MostafaElramal/cloud-campus-ideas-29692-29693/issues/2
+- Issue #3: https://github.com/MostafaElramal/cloud-campus-ideas-29692-29693/issues/3
+- PR #4 (seat 29693, merged): https://github.com/MostafaElramal/cloud-campus-ideas-29692-29693/pull/4
+- PR #5 (seat 29692, merged): https://github.com/MostafaElramal/cloud-campus-ideas-29692-29693/pull/5
