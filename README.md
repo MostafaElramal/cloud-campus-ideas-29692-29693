@@ -26,6 +26,7 @@ Course materials such as lectures, slides, illustrations, and past papers are of
 - Students looking for course materials.
 - Instructors and teaching assistants uploading official files.
 - Course representatives helping to keep the folders organised.
+- Students with part-time jobs or long commutes, who need to access materials outside the university network.
 
 ## Benefits
 
